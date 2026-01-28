@@ -1,0 +1,55 @@
+{
+  "name": "02_RegistrationNotification",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "cab5143f-d73c-4190-bdd4-ceb79b1b8adc",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.1,
+      "position": [
+        -256,
+        -128
+      ],
+      "id": "91530ef9-6d39-44fa-a451-ae12987e4717",
+      "name": "Webhook - Nhận Đăng Ký",
+      "webhookId": "cab5143f-d73c-4190-bdd4-ceb79b1b8adc"
+    },
+    {
+      "parameters": {
+        "content": "##Kết Nối Web",
+        "height": 304,
+        "width": 352
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -352,
+        -208
+      ],
+      "id": "071aea67-8a48-4c83-a50b-413508247a11",
+      "name": "Sticky Note"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Webhook - Nhận Đăng Ký": {
+      "main": [
+        []
+      ]
+    }
+  },
+  "active": true,
+  "settings": {
+    "executionOrder": "v1",
+    "availableInMCP": false
+  },
+  "versionId": "175f43b4-4bcf-4d85-b6a0-ec9b2765e89d",
+  "meta": {
+    "instanceId": "8ae9064574590f4bef62fe6c8cafaae52a5a90dd40cb184103af1049753a2d5d"
+  },
+  "id": "YOUehf3RAQtPRKOR",
+  "tags": []
+}
